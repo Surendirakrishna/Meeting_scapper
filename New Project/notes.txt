@@ -1,0 +1,435 @@
+ Thank you.
+ And so, Professor, we have three options.
+ I'm from the . Amaso is a senior architect,
+ who works closely with Professor Padueta.
+ respect as part of the child. Um, so, uh, he has a very high level
+ I think it comes to elaborate him on the
+ but he has a high level understanding of the proposal that he submitted to Indian Army
+ and the multiple pieces that were
+ and the idea of behind building a platform that can be taken to multiple prospects
+ as a tender document integration system that is one.
+ Both are AI engineers who will be part of the engineering
+ who will help us build the platform. So that's the team that we have.
+ I'm having the call, Professor. Hello, Professor Murli? Yeah, yeah, yeah.
+ Yeah, yeah, yeah, yeah, perfect. Yeah, thanks, thanks, Prasanna, for that introduction.
+ I will just, and what about the others like Arsha, are you aware of
+ what this is all about, what we are trying to do,
+ uh do you have any music there yeah uh
+ That's okay, not a problem. Let me just give a quick guidance.
+ a quick overview of what we are trying to do and
+ and what could be the kind of complexities that we could expect in this work.
+ so that all of us are prepared. And I would also like to know from you all,
+ or doing the kind of work that I'm going to explain now, what would be the kind of information
+ that I would be needing so that I also prepare from my side,
+ my side to support you with the required documentation and also required information.
+ because only then it will be meaningful. Otherwise we keep talking, but nothing comes out.
+ So, when I complete the process, I will be able to
+ my overview, then probably you can come up with your own
+ feedback on what is your requirement to achieve this. Okay.
+ So, yeah, so if,
+ to put it in a very high level. See, we are trying to come up
+ with a tool that can help in reducing the time that a
+ client would require to bring in a supply chain
+ a partner into that project.
+ Let's say you are working for a public sector client, a government client.
+ These clients typically have a procedure that they follow to select the contractor.
+ It's not that anybody, any client can set up any contract just like that whoever they
+ So there is a process and this process is required to ensure transparency in
+ in the process of selection of a contract. So you might have heard about this, right?
+ The weak quotations are submitted, the least quotation is selected. So this is all a part of the process
+ Now what typically happens is for let's say a
+ if you are talking about a very simple work. Like for example, I am saying I want a computer to be supplied.
+ So I cannot, if I am a government servant, I cannot buy a computer just like that
+ from the market wherever I want. I need to ensure that I get sufficient number of containers
+ I look at the technical aspects and then finalize this and then look at the cost
+ and select the contractor or the vendor who can supply me the same computer with the least cost.
+ Now, computer might be a fairly standardized item.
+ And for me to know what kind of computer that I need, it is mostly that
+ I can put down that. I can say, OK, what should be the kind of monitor? What should be the kind of key?
+ what should be the kind of house, whether it should be a, I want to say wired house or a blue board house
+ or what kind of keyboard, what kind of CPU, what kind of memory, what kind of patterns
+ So I can write down on a sheet of paper and I can...
+ Thank you so much for watching.
+ I can call multiple vendors, tell them
+ that this is what I want, you tell me what is the price that you want to charge me. So this is quite easy.
+ doing some high level operations. Then you may not be able to decide on what is your requirement,
+ and get the requirements from them and put that at workplace and then again come up with
+ with your requirements document. So, if you look at this as and when
+ your requirements become more complicated, more stakeholders are involved,
+ people are involved in gathering the document that you need to give it to the potential suppliers
+ In construction this becomes even more complicated because we have
+ thousands and thousands of items, different disciplines like electrical,
+ mechanical, civil, nowadays even computer science
+ architects, so there are so many different kind of people involved, so many different kinds of materials
+ involved. So it becomes very, very cumbersome and complicated for me.
+ to put down everything as a requirement list and give it to the potential bid
+ bidders for them to put a price on them. Now, I have to gather this information from
+ different people and in the process of gathering this information from different people there
+ very good chance that I can result on certain things. I can duplicate some things or I can
+ I can add certain things which actually may not be required. And also,
+ I am not very clear of certain other things. So there can be a whole lot of communication
+ communication problems if there are so many people that are involved.
+ This really happens in construction projects. And if this somehow becomes
+ So, we create this document and give it to the bidders. The bidders also quote for the project.
+ later when the project starts functioning,
+ startup. Like for example, if I take a computer example, if you have not defined what kind of
+ hard disk you want and you say that you want X type of hard disk after
+ after the order is given. And the vendor says, no, no, no,
+ that this was the type of artist, I was thinking of a different type of artist, then that's where the problem starts.
+ think of a cheaper alternative, I might think of an expensive alternative and that's where
+ Now to avoid this, the document that they prepare as an
+ the employees requirement or the contractual requirement document that I am going to prepare
+ has to be as detailed as possible, and it has to be as accurate as possible. But it is humanly
+ very difficult to do it because you have multiple people, multiple items, different disciplines.
+ of work. Now, in real life, what we do is we get information
+ from different people and we put that at one place and float it as a river.
+ don't have the time or energy or the expertise to see if there's anything missing
+ or if there's anything duplicating or anything added multiple times and things like that.
+ This is where I thought we could, and this process is a commonly, it's just kind of a standard
+ So they know from which place which document has to be gone.
+ Now, if this process can be automated and in the
+ the process of this automation, there can be an automatic check on the information integrity
+ in the document, automatic check on where could be the possible issues based
+ based on the past experience. Like if I look at a similar tender document in the past,
+ Now what I am going to do, now let's say I am constructing a building and
+ If I have already constructed a similar building in the past, then the requirements for this building
+ more or less match with a similar building in the past. So, but for that, I need to first extract the building
+ and compare with that to see if there's anything missing. Now, these things manually is impossible to do it
+ with thousands and thousands of buildings and getting the right building which matches the current requirements
+ is very very difficult so this is again where i can use artificial intelligence to
+ map similar projects and compare the current project requirements with the previous similar
+ similar projects and see where is the gap and what is needed and realize that okay,
+ in the previous project this particular item was there and the tool will automatically highlight that
+ project, although it is similar to the previous project, this item is not there. Or this particular item is not there.
+ is repeated five times in different places and or this particular
+ method was this particular item had to be delivered in this particular method but as per this
+ But as per the previous document, you did it in different method.
+ this project you did not mention something because of which you entered into a problem
+ Now I need to check if the same information is still missing in the document. Because if it is missing, I need to add
+ I don't want to again face the same kind of problem with the contractor in this project also. So this is,
+ So, if I have this huge amount of learning that is available in the fast projects, I
+ to be brought in into the current project and to make sure that things are wholesome and complete.
+ Other thing is there are various documents specific to this particular project
+ coming from different departments, different people, different disciplines. I need to gather all those things and I need to
+ to prepare one common document that captures the requirements of everyone.
+ Let me just try to show you how this particular document would look like. I'm just sharing my screen.
+ in just two minutes that I'm just taking out the required document.
+ Yeah.
+ Hello?
+ Thank you.
+ Thank you.
+ The
+ Thank you.
+ Yeah.
+ I'm not able to share my screen. I'm not able to share the screen.
+ If you can enable it, we can share the screen.
+ Thank you.
+ Yeah, can you please turn up? I'm sharing my screen, but I request
+ This is a document that I have got from military engineer services, this is only for the purpose
+ of discussion and not to be shared, the video recording should not be shared anywhere else
+ sure
+ Right, so this is, are you able to see my screen?
+ Yes. Yeah. Now look at this. This particular 56 page document
+ is what will be shared with the contractor. This entire document will be shared with the contractor.
+ And this document is more or less the standard document.
+ will have information from different places. Like for example, the ones that are highlighted here,
+ This particular information is to be generated for a given product.
+ For example, another information, like name of the work. This particular information should
+ generated should be extracted from a document called PIP. There's project information,
+ Then again this particular document, if you look at this particular item,
+ has to be extracted from another document called manual on contracts.
+ So this particular document item has to be extracted from again manual contracts but
+ will have multiple things. I need to look at the project value and correlate.
+ project value with the right person who is the authority to sign and then that information
+ Again, if you look at this, this particular information, the user has to get it.
+ Then again this particular information has to be again given based on your
+ user
+ has to be entered by the user. Now this is the project cost.
+ Now, this project cost will be available in a document called technical sanction.
+ this information from technical sanction. Period of completion is actually calculated
+ calculated based on previous projects. We need to know same kind of project, how many
+ So we need to be able to extract the information from previous projects.
+ Nowadays, in general what people do is they put it in place of their experience. They say, okay, 180 days,
+ But scientific way of doing it would be trying to see if
+ A similar project which is around 24 lakhs, which is something of provision of some wall
+ maybe at a different place, but these are all repetitive projects, if this is a kind of a wall
+ So it's easy for me to pick up this information and
+ what was the time that was required to complete the project. Then what should be the cost of the tender and all that.
+ So, again what is the formula to calculate the cost is again explain in something called
+ in this document comes from different places. Now all these places have to be taken
+ And this existing template has to be filled with the information
+ of different documents. And it may not be only documents, but it can be information from documents
+ print documents or else it can be information from various projects. Also once this document
+ I need to compare this document with my past history.
+ of disputes with other contractors. Now if I have a document like this, would there be any
+ potential for a particular kind of dispute with contractors. So that also analysis I need to make.
+ that can be made from past court cases or something called past arbitration court cases.
+ This is horrible.
+ .
+ this is an example that I showed you from just a minute let me just
+ quantity of production on average. Not.
+ clients which are having different kind of
+ source of information. I am just going with one more point here.
+ So if you can just see my screen here.
+ just make it full screen
+ So...
+ Thank you.
+ Yeah. Now if you look at this, if I need to prepare one part of the document,
+ for schedule A, I need information from so many different documents. So it should, the information
+ has to flow from so many different . So and also, if I need to prepare
+ something called schedule B, information has to go from so many different documents.
+ all the information in the left hand side would be there with you and we need to prepare
+ And how the information flows from which document it flows is something that I've given you
+ on this particular sheet. Or we can, this is for one particular organization, one military engineer services.
+ can change from organization to organization. And even this nomenclature of information also might change from organization to organization.
+ Now what we need to prepare is
+ a kind of a tool which will help any organization, and a tool which would say, for example,
+ For example, the organization would say,
+ These are all the list of documents from which we prepare the tender document and we get that information.
+ and using this information we prepare the final output
+ which has extracted the right information from right place from these inputs.
+ So this is broadly that we
+ Thank you.
+ only third last year
+ I'm not going to do that.
+ And let's get one more time.
+ Thank you.
+ and even work ratios. So, I mean, personally I think
+ There is an input, there is an output and there is a transformation of the
+ the input from various sources to this one.
+ I was trying to make it a little bit from the scope point of view.
+ and then we'll start making it bigger and bigger and bigger.
+ and for every type of a domain, every type of an industry, every type of a
+ or a contract that we have to write,
+ or a bid document that we have to write. Every domain or in every industry carries a set of
+ standard set of documentation that they would want to do.
+ back yeah yeah yeah i'm sorry uh where was where did you lose me
+ When you show the slide on the input and output and you
+ you were trying to explain it for the multiple industries or multiple domains.
+ You were just thinking of that. Yeah, OK. So what I'm trying to say here is
+ that we basically need a tool that can receive a set of input data from the client.
+ and generate a set of output data as per the project's requirements. Now, the challenge here
+ the input data might be different for different clients and output requirements would be different for different clients.
+ Second, the mapping between the input data and output data might also be
+ be different from different for different clients. So our tool that we want to prepare
+ must be capable of receiving this input data and also
+ the information regarding the mapping of this input data and then it should be able to generate
+ whatever we want. This is broadly what we need
+ But there are many things that would come up in the process of doing this because I am
+ I have only given you an overview, but to do this, there are multiple small, small modules that we need to do, which we can do.
+ can keep discussing as we proceed further. But I would like to know from all of you,
+ the overall broad understanding is clear or you would like me to explain any particular section?
+ Yeah, thanks. Yeah, so before Varsha, you can kind of
+ So at the high level, I think the requirement is clear.
+ what needs to be done, what the platform needs to do is clear.
+ I think from the requirements perspective, at least like Sri Akshaya Surendra, I know probably
+ might sound a little complex to you. We can even take it offline and we
+ give you a little more in-depth understanding of what this exactly means or what professor exactly
+ I told you. There is no specific questions being fit to kind of ask in the session itself.
+ This we don't know, but we did have a heart attack.
+ Correct.
+ I also go to a profession.
+ I'm trying to
+ kind of reword whatever you have said so that the understanding is much more clear.
+ So, currently,
+ I mean, let's take the example of MES and then we'll try to expand it.
+ to be wider domain, wider in the pre and same time.
+ In the context of MES, there are a set of input documents
+ of multiple formats, multiple languages.
+ and everything. And every document has certain
+ give it as an input to the final document that we are actually making.
+ Right. The final document, or I would say the big document in this case,
+ which I call the final document, follows a standard set
+ of sections, document headers and everything.
+ And every placeholder in the particular document other than the normal
+ English which comes as a standard verbage from the standard documentation.
+ Every content header or in every content section or a context
+ text or the placeholder comes from very, very specific
+ documents that are available in the particular folder
+ or R B this one. That is? So for us to generate this value,
+ document, we need all these things. In addition to the English verbage that we need to
+ which is the standard clauses and all these things, you need to pick it up. That is the first ask.
+ The second ask is, now
+ I want to do a financial analysis, I want to do a risk analysis,
+ wanted to do a history analysis of this particular bed, which
+ one is on the financial part of it. Is it the correct cost with all my previous efforts?
+ Exactly. Are all the legal
+ and any types of things that we write into the document
+ all our risk capabilities, obligations that we have.
+ What is predominantly telling? Is it a risky project or is it a...
+ a project that we can go ahead with this window. Right. And the third part of it
+ is that providing a from the system is it a
+ is it a go or no go decision to send it to the vendor or to the multi-billionaire?
+ from the documental perspective. Kind of, but I need to
+ to tell you something. You go ahead. I'll come back to you.
+ but of the, I would say the problem statement that we are trying to
+ The third part of the problem statement is how do you
+ How do I get this right? Financial analysis, risk analysis,
+ and everything, use two inputs. One is the exit.
+ existing set of big documents that we have given. And the second part of it is,
+ project execution documents that actually what are all the different
+ what are all the different things that happened during the execution of that particular project.
+ that had an impact on the contract in terms of office.
+ in the past. So there is a big document and then there is a project
+ For the lack of right word, I'm giving a word to it as a project execution document.
+ either delayed the project or delayed the or over
+ shot the cost or had lot of arbitrations.
+ And because of it, we have to go to the entire set of the project execution document.
+ I need these two as an input, I need to find out what are all
+ that can go wrong in this project and highlight it back to the
+ the bidder, the person who is wanting to give it to the
+ I will wait for it to prepare and then I give all the suggestions upfront
+ and ask the user either to accept it or reject it or do some more work on
+ Right, right. That is the third part of the problem statement.
+ And the fourth part of the problem statement is, as usual, which is all about
+ about MIS reporting and everything, all these things. And in addition to that,
+ The fifth part of it is the workflow of how do I do this?
+ the fifth part and the sixth part is how do I take it outside
+ which is as a part of client onboarding.
+ by math what is what from this point of view, from the client point of view
+ and then create set of rules, workflows that I can customize
+ or that I have that I can customize to the client so that it can be used
+ by that either that domain or that industry, whatever it is.
+ So these are the six tough problem statements to your main problem statement.
+ Okay, let me, if I can, I'll just give you a small,
+ put on each of this so that we are on the same page. Sure, sir.
+ So the first point regarding the, what was your first point on? It was on the
+ The capturing information for the . Capturing input, yeah, the inputs.
+ So now this final bid document that I showed you on the screen was one document.
+ need not actually be one document. It can be seven or eight different documents that actually form a part of the final
+ with documents. Correct. So one example I showed you.
+ but you might have some more documents like that, which is again similar thing, we need to get information
+ different sources that something that you that is definitely there
+ For example, I told you one, but it can be 3, 4, 5, 6, 7, 8, 9, 10 also.
+ Point taken. A big document can have an
+ A, next year B, schedule A, schedule B, anything and everything related to do that.
+ Yes, sir. Got it. Exactly. That is one. Secondly, your second point was that,
+ was on looking at calculating certain information
+ based on the available . What was the second point?
+ was reading the right content header, content text and inserting
+ into the solution document, in this case the bid document.
+ is the transformation of data available in this input system, so our input documents.
+ into the final document. And for that, we need to know which document
+ has what type of data and if we can create a mapping table out of it, we will be able
+ to think about it and write that particular section, particular value, particular
+ verbage and everything into the final solution document or the bid document.
+ That is a transformation path. The third path of fit I was telling about
+ analysis, risk analysis, financial analysis, and any
+ type of analysis that we have to do. Good analysis. Yeah, so now again, when it comes to
+ comes to this previous risk analysis, like for example, to see
+ the project cost that we have estimated and also the project completion time that we have
+ seen is it right or wrong with respect to the previous projects, the challenge here
+ number one, identifying previous products. Because I find two different products
+ different types of projects. I might do a road project, and I might do a airport project.
+ So, first of all, I need to know the
+ to know that when the information that's available in the project and should in the
+ the given by the client from the database, we should be first able to say, okay,
+ we can see that these are the top five projects that are closest to this, something like that.
+ So that would be a sub-challenge under this particular point. That is something that I am able to do.
+ to understand it. Am I right? Correct, sir. You are very right.
+ You may have the data, but the data is not in the format or in the structure in which
+ we can do some analysis. Again, with the raw data, you need to transform it,
+ and then start coming up with an analysis for this, for the current bid.
+ With the previous, all the previous bids at the project execution document. Correct. Point taken.
+ So these were the few points that I just wanted to tell. Otherwise I think you are understanding
+ is in language for this one. Very good.
+ Sure. Okay. Fair enough.
+ No, I was wanting to ask Professor Nath.
+ Now, I mean, we have a view of what is what. I'll again run through the data.
+ recording and kind of put some block diagrams to make sure that what can all be
+ the different scenarios, what can all be the different of course, I think on the top of whatever the PPD
+ I'll try to expand a little bit more and then try to do that work with Sivisha
+ and others. What are the now, I mean, point again
+ back to Ravana, how do we want to take this forward?
+ So, with my suggestion, I think probably you can also, Professor, you can also kind of
+ say what is in your mind. See basically I think we are talking about a very
+ a bit of a larger picture platform that caters to multiple institutes.
+ So, though the requirement sounds simple, it is going to have its own complexity.
+ They arrive from the sources to pick the data and
+ logic it does to apply to generate the document and then the
+ about learnings, etc, etc, etc. So I think we need to grow.
+ some more sessions to kind of deep dive a bit and understand
+ and these are the topics. So my conclusion is, I think probably
+ we should try to build a MVP or a
+ or something to start with, which targets the most complex part of the platform.
+ which needs to be cracked. Because there should definitely be platforms in the market which
+ already does a tender document generation system. So if we have to build something
+ and guessing that we will build something that will have its own USP or something that's
+ that's not commonly available in most of the platforms.
+ look at identifying those things and start building an MVP which cracks
+ the most complex features are parts of the platform.
+ and then take it from there and put a roadmap for a phase 1 launch or a phase 2 launch.
+ Does that sound like a plan? Yeah, it does, but I would just say
+ I would just say one thing that we try to do an analysis of which are all the companies that can do this kind of
+ But unfortunately, we could not find, or unfortunately, whatever you want to call,
+ We don't find that kind of an organization because we analyzed
+ the top three, four guys, that is what we call as contract C, ICERTIS,
+ These are the three guys who claim to be the best in the sport.
+ speed of document analysis, risk analysis. They do a post contract risk analysis.
+ Post contract and obligation tracking and fulfillment of obligations.
+ We are looking at the pre-contract. That is, before we sign the contract, the docs are trying to generate.
+ I don't have any such tools to the best of my knowledge, at least seven or eight years ago.
+ that sense that i've seen doesn't speak about this even though they speak this they talk about this
+ very simple single line item items and not say 100, 200 line
+ of items like what we see in construction products.
+ Look at the city on labs, app test. Oh no, no, I,
+ into this three documents, three things, contract, contract Z and
+ iService. Yeah, iService is post. Because I have worked at that company.
+ that one, serial labs are aptus, both are commercial
+ software, but they do pre-contracting also.
+ Okay, that is one. Okay, we can do some analysis.
+ the links for these tools. I'll also explore from my side.
+ I'll do that, sir. So, Prasanna, rather than again, I mean, immediately getting into that
+ that MVP mode, right? First of all, identification of the MVP, we need to find out what is the MVP
+ that MVP that can solve one problem. We have to figure out what is it.
+ So that is one. Second is, in addition to this commercial software, right,
+ My thinking is that there should have been a lot of open source
+ that can patch in lot of these things to get something done.
+ Now that we understand what are all the different
+ out of the main problem, from the main problem segments, we have identified around
+ to fix tough problems that everything has its own features,
+ So if you are able to identify the
+ what are all the different tools that are available, so sensors tools that are available,
+ Then we can figure out a way of how do we want to integrate all these things so that
+ that becomes a little bit faster. That is one way of doing things. The second way of doing things
+ Yes, look at again, revisit this presentation.
+ multiple times, write its law of how it will work,
+ and then from there take an MVP of what to do and how to do.
+ Yeah. Are you referring to something like a business value canvass where we talk about?
+ what problems they are going to solve and then... Yeah, correct. That, I mean that is...
+ a traditional road but my thinking is that rather than going into this again
+ to do something on our own. Take, find the off the shelf, open source
+ alternatives for every functionality. All these things will not be put in one,
+ very difficult to get. If we get it, it is from the commercial software.
+ which we don't want to look at it. The other way to do it is look at the open source
+ for each and every functionality, figure out how we can want to integrate it and then start
+ identifying even in the same functionality or the set of features or functionalities.
+ there will be multiple tools available, multiple technology stack available.
+ need to find out all these things, then find out for each and every stat which one is the
+ best, then integrate it. That can be a, I know initially it will take a little bit more time.
+ But if you spend that analysis work on that one, because by that time,
+ you would have already gotten the source code. It is only the problem of integrating it and customizing
+ for what we need. Then it will become little bit, I thought,
+ that would be a good jump start for us. So, so the soup kind of come up with the idea
+ action items out of this discussion so we will discuss internally you will do those
+ block diagrams, etc. You will also kind of give some
+ leverage Shri Varsha's Vendranath for any analysis of the open source tools?
+ and then we will get back to Professor Murali in terms of what is it that we need
+ from his side to kind of move forward and move on to the next step.
+ Is that a fair summary of the next action items?
+ Yes. From Professor Morley to CIMA.
+ Yes. Arvind. Yes, yes. I think, yes, yes. You are, you are.
+ So it sounds like a plan. So maybe in the next, today's Monday,
+ Not that we may not have made great progress, but at least to be connected means I was
+ continuous calls to make sure that we know what we are making
+ as a progress, what tools we have identified, what open source tools we have identified,
+ and from there we know how we are progressing. Otherwise, right, after all,
+ weeks of the birth certificate is not going in, the entire work will go for a toss.
+ So, I'm personally thinking we should do one more call.
+ so all on all across ... in sell
+ Monday and Thursday.
+ Initially twice a week so that we know what we are doing.
+ Then after that we can decide. If we don't want it, we don't want it. It's okay. Perfect.
+ No, no, no, no, no, no. Monday and Thursday, around this time, it's OK with me.
+ Monday or Thursday, four days are okay with you. Okay, I will put it in the calendar.
+ So, yeah, that would be something to think about. So, yeah, that would be something to think about. Sh ad Lead s a
